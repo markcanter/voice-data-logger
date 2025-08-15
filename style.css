@@ -1,0 +1,162 @@
+body {
+  font-family: sans-serif;
+  padding: 1rem;
+  max-width: 600px;
+  margin: auto;
+  background: #fafbfc;
+  box-sizing: border-box;
+}
+
+h2 {
+  margin-bottom: 0.5rem;
+  font-size: 2rem;
+}
+
+#listeningLabel {
+  font-weight: bold;
+  color: green;
+  margin-bottom: 0.75rem;
+  display: none;
+  font-size: 1.2rem;
+}
+
+textarea {
+  width: 100%;
+  min-width: 0;
+  height: 250px;
+  font-size: 1.25rem;
+  margin-top: 1rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+  padding: 0.75em;
+}
+
+.button-row button,
+.footer-buttons button,
+select {
+  font-size: 1.1rem;
+  padding: 0.75rem 1.5rem;
+  margin: 0.5rem 0.25rem 0.5rem 0;
+  border-radius: 8px;
+  min-width: 44px;
+  min-height: 44px;
+}
+
+.footer-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5em;
+  margin-top: 1rem;
+}
+
+#headerField {
+  height: 4em;
+  font-size: 1.1rem;
+  resize: vertical;
+  margin-top: 0.5rem;
+  border-radius: 8px;
+  padding: 0.5em;
+}
+#notesBox {
+  height: 0.495em; /* increased by 15% from previous desktop value */
+  font-size: 1.1rem;
+  resize: vertical;
+  margin-top: 0.5rem;
+  border-radius: 8px;
+  padding: 0.5em;
+}
+#pauseButton {
+  font-size: 1rem; /* reduced by ~30% */
+  padding: 0.75em 1.5em;
+  min-width: 44px;
+  min-height: 44px;
+  border-radius: 12px;
+  margin-bottom: 0.3em;
+  transition: color 0.5s ease;
+  background-color: #dc3545;
+  color: #fff;
+  border: none;
+}
+
+#prefixField {
+  width: 5em;
+  font-size: 1.125rem;
+  border-radius: 8px;
+  padding: 0.5em;
+  border: 1px solid #ccc;
+  margin-top: 0.25em;
+}
+
+/* 🎯 Start & Stop buttons */
+#startButton,
+#stopButton {
+  font-size: 1rem; /* reduced by ~30% */
+  padding: 0.75em 1.5em;
+  margin-bottom: 0.3em;
+  border-radius: 12px;
+  min-width: 44px;
+  min-height: 44px;
+  transition: color 0.5s ease;
+}
+
+/* 📦 Container (adjust only if needed) */
+#buttonContainer {
+  display: flex;
+  gap: 1em;
+  margin-bottom: 0.5em;      /* Controls space below buttons */
+}
+
+/* 🧾 Logger Textbox */
+#output {
+  font-size: 1.2rem;
+  margin-top: 0;
+  border-radius: 8px;
+  padding: 0.75em;
+  border: 1px solid #ccc;
+  min-width: 0;
+  width: 100%;
+  box-sizing: border-box;
+  height: 1.5em; /* increased by 50% for desktop */
+}
+/* Responsive/mobile improvements */
+@media (max-width: 600px) {
+  body {
+    padding: 0.5rem;
+    max-width: 100vw;
+  }
+  h2 {
+    font-size: 1.3rem;
+  }
+  textarea {
+    font-size: 1.05rem;
+    height: 120px;
+    min-height: 44px;
+  }
+  #headerField {
+    font-size: 1.05rem;
+    height: 80px;
+    min-height: 44px;
+  }
+  #notesBox {
+    font-size: 1.05rem;
+    height: 36px; /* increased by 15% for mobile */
+    min-height: 36px;
+  }
+  #output {
+    font-size: 1.05rem;
+    height: 180px; /* increased by 50% for mobile */
+    min-height: 44px;
+  }
+  .button-row button, .footer-buttons button, select {
+    font-size: 1rem;
+    padding: 0.75em 1em;
+    min-width: 44px;
+    min-height: 44px;
+  }
+  .footer-buttons {
+    flex-direction: column;
+    gap: 0.5em;
+  }
+}
+

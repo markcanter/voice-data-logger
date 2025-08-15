@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Voice Entry Data Logger</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h2>🎧 Voice Entry Data Logger</h2>
+
+  <div id="listeningLabel">Listening...</div>
+  <br>
+  <label for="unitSelect">Select Units:</label>
+  <select id="unitSelect">
+    <option value="inches">inches</option>
+    <option value="feet">feet</option>
+    <option value="cm">cm</option>
+    <option value="mm">mm</option>
+    <option value="degrees">° degrees</option>
+    <option value="gallons">gal</option>
+    <option value="psi">psi</option>
+  </select>
+  
+  <!-- ID Prefix Field -->
+<br>
+<label for="prefixField">ID Prefix:</label>
+<input type="text" id="prefixField" value="D" maxlength="5">
+
+<!-- Output Header Field -->
+<textarea id="headerField" rows="2" placeholder="19709-FAB&#10;Plate ID B1&#10;X-dimensions"></textarea>
+
+<textarea id="notesBox" rows="2" placeholder="Add inspection notes or observations..."></textarea>
+
+  <div class="button-row">
+  <button id="startButton" onclick="startDictation()">Start Voice Entry</button>
+  <button id="pauseButton" onclick="togglePause()">Pause</button>
+  <button id="stopButton" onclick="stopDictation()">Stop</button>
+</div>
+
+  <textarea id="output" placeholder="Voice entries will appear here..."></textarea>
+
+  <div class="footer-buttons">
+  <button onclick="copyToClipboard()">📋 Copy to Clipboard</button>
+  <button onclick="redoLastEntry()" class="redo">🔄 Redo Last Value</button>
+  <button onclick="resetText()" class="reset">🗑️ Reset</button>
+  </div>
+
+  <script src="script.js"></script>
+
+
+</body>
+</html>
