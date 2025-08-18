@@ -8,8 +8,9 @@ body {
 }
 
 h2 {
-  margin-bottom: 0.5rem;
+  margin-bottom: 0.1rem; /* reduced space below title */
   font-size: 2rem;
+  text-align: center;
 }
 
 #listeningLabel {
@@ -18,6 +19,7 @@ h2 {
   margin-bottom: 0.75rem;
   display: none;
   font-size: 1.2rem;
+  text-align: center;
 }
 
 textarea {
@@ -59,8 +61,8 @@ select {
   padding: 0.5em;
 }
 #notesBox {
-  height: 0.495em; /* increased by 15% from previous desktop value */
-  font-size: 1.1rem;
+  height: 0.742em; /* 50% taller than previous desktop value */
+  font-size: 0.825rem; /* reduced by 25% from previous value */
   resize: vertical;
   margin-top: 0.5rem;
   border-radius: 8px;
@@ -83,9 +85,10 @@ select {
   width: 5em;
   font-size: 1.125rem;
   border-radius: 8px;
-  padding: 0.5em;
+  padding: 0.25em; /* reduced padding for half height */
   border: 1px solid #ccc;
   margin-top: 0.25em;
+  height: 1.1em; /* force height to half previous, matches font size */
 }
 
 /* 🎯 Start & Stop buttons */
@@ -139,9 +142,9 @@ select {
     min-height: 44px;
   }
   #notesBox {
-    font-size: 1.05rem;
-    height: 36px; /* increased by 15% for mobile */
-    min-height: 36px;
+    font-size: 0.79rem; /* reduced by 25% from previous mobile value */
+    height: 54px; /* 50% taller than previous mobile value */
+    min-height: 54px;
   }
   #output {
     font-size: 1.05rem;

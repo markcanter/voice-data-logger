@@ -9,7 +9,7 @@ function togglePause() {
     giveFeedback({ text: "Paused...", speak: true });
   } else {
     isPaused = false;
-    document.getElementById("listeningLabel").textContent = "Listening...";
+    document.getElementById("listeningLabel").style.display = "none";
     pauseBtn.textContent = "Pause";
     giveFeedback({ text: "Resumed listening.", speak: true });
   }
